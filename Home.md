@@ -31,7 +31,7 @@ The problem arises when you want to use the outer loop's index after the embedde
        cat("\nOuter index i:", i, "\n")
    
          for ( i in c(4, 6)) 
-           cat("\n   Inner index i:", i, "\n") }
+           cat("\n   Inner index i:", i, "\n") 
      
        cat("\n'i' index after embedded loop:", i, "\n")
     }
