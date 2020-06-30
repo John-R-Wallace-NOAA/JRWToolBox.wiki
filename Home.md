@@ -26,7 +26,7 @@ This process allows the same looping index to be used by an embedded loop
 
 The problem arises when you want to use the outer loop's index after the embedded loop is finished:
 
-    for( i in 1:5 ) {
+    for( i in 1:3 ) {
 
        cat("\nOuter index i:", i, "\n")
    
