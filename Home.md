@@ -20,7 +20,7 @@ This process allows the same looping index to be used by an embedded loop
        cat("\nOuter index i:", i, "\n")
    
        for ( i in c(4, 6)) 
-          cat("\n   Inner index i:", i, "\n") }
+          cat("\n   Inner index i:", i, "\n")
     }
 
 
