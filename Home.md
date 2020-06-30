@@ -10,9 +10,9 @@ From the R help for the control-flow construct for():
        When the loop terminates, var remains as a variable containing its latest value.”
 
 
-Hence, there is an immutable looping variable ‘var’ that remains in memory. This ‘var’ is copied to the '.GlobalEnv' and this copy is the one used within the loop and can be changed or deleted. 
+Hence, there is an index on the elements of 'seq' that remains hidden in memory. The variable 'var' is assigned the value of the current 'seq' element in the '.GlobalEnv' and can be changed or deleted. The next iteration of the loop assigns 'var' the next element of 'seq', so the previous value of 'var' (potentially changed) is irrelevant. 
 
-This process allows the same looping index to be used by an embedded loop
+This process allows the same looping index to be used by an embedded loop:
 
 
     for( i in 1:5 ) {
