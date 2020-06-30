@@ -65,22 +65,22 @@ Here the outer loop index is saved outside of R and reinstalled after a black bo
     file.remove(i.save)
     
 
-So without the extra information lines, there is only 4 extra lines of code needed:
+So without the extra information lines, there is only 3 or 4 extra lines of code needed:
 
 
-    i.save <- tempfile()
+    i.save <- tempfile() # 1
      
      for( i in 3:4 ) {
      
-       save(i, file = i.save)
+       save(i, file = i.save) # 2
        
        'Black box function run'
        
-       load(i.save)
+       load(i.save) # 3
        '...'
     }
      
-    file.remove(i.save)
+    file.remove(i.save) # 4 (optionally)
     
 
 
